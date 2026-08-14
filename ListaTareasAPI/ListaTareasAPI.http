@@ -1,0 +1,6 @@
+@ListaTareasAPI_HostAddress = http://localhost:5250
+
+GET {{ListaTareasAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
